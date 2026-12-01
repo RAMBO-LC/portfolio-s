@@ -1,7 +1,15 @@
-import { FiArrowUpRight, FiBookOpen, FiClock, FiDroplet, FiCpu, FiLayers, FiScissors } from "react-icons/fi";
+import { FiArrowUpRight, FiBookOpen, FiClock, FiDroplet, FiCpu, FiLayers, FiMic, FiScissors } from "react-icons/fi";
 import "./Work.css";
 
 const projects = [
+  {
+    name: "VaaniPay",
+    icon: FiMic,
+    stack: "React / TypeScript",
+    description: "Practise a payment by voice in English, Hindi, Gujarati, or Hinglish. Review the recipient and amount before confirming with simulated money.",
+    link: "https://vaanipay.rambo-5697.chatgpt.site/",
+    action: "Try the simulator",
+  },
   {
     name: "Shared Brain",
     icon: FiLayers,
