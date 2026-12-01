@@ -18,6 +18,7 @@
   gap: 1rem;
 }
 .work-project {
+  position: relative;
   display: flex;
   flex-direction: column;
   padding: clamp(1.3rem, 4vw, 2rem);
@@ -44,6 +45,7 @@
   padding-top: 1rem;
   border-top: 1px solid #383838;
   justify-content: space-between;
+  flex-wrap: wrap;
   color: #ededed;
 }
 .work-action svg { width: 1.15rem; height: 1.15rem; }
@@ -52,3 +54,7 @@
   .work-project:is(:hover, :focus-visible) { transform: translateY(-2px); }
   .work-project:is(:hover, :focus-visible) .work-action svg { transform: translate(2px, -2px); }
 }
+
+.work-action a { display: inline-flex; gap: .4rem; align-items: center; color: inherit; }
+.work-primary::after { content: ""; position: absolute; inset: 0; border-radius: 20px; }
+.work-video { position: relative; z-index: 1; }

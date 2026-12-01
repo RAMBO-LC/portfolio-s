@@ -9,6 +9,7 @@ const projects = [
     description: "Practise a payment by voice in English, Hindi, Gujarati, or Hinglish. Review the recipient and amount before confirming with simulated money.",
     link: "https://vaanipay.rambo-5697.chatgpt.site/",
     action: "Try the simulator",
+    video: "https://youtu.be/B0tlQpb2y0Q",
   },
   {
     name: "Shared Brain",
@@ -65,13 +66,16 @@ export default function Work() {
     <section id="work" className="portfolio-work" aria-labelledby="work-title">
       <h2 id="work-title">Selected work</h2>
       <div className="work-list">
-        {projects.map(({ name, icon: Icon, stack, description, link, action }) => (
-          <a className="work-project" href={link} key={name} aria-label={name + " — " + action}>
+        {projects.map(({ name, icon: Icon, stack, description, link, action, video }) => (
+          <article className="work-project" key={name}>
             <div className="work-meta"><Icon aria-hidden="true" /><span>{stack}</span></div>
             <h3>{name}</h3>
             <p>{description}</p>
-            <span className="work-action">{action} <FiArrowUpRight aria-hidden="true" /></span>
-          </a>
+            <div className="work-action">
+              <a className="work-primary" href={link} aria-label={name + " — " + action}>{action} <FiArrowUpRight aria-hidden="true" /></a>
+              {video && <a className="work-video" href={video} aria-label={"Watch " + name + " demo on YouTube"}>Watch demo on YouTube <FiArrowUpRight aria-hidden="true" /></a>}
+            </div>
+          </article>
         ))}
       </div>
     </section>
