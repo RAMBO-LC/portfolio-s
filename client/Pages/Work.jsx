@@ -1,4 +1,4 @@
-import { FiArrowUpRight, FiBookOpen, FiClock, FiDroplet, FiCpu, FiLayers, FiMic, FiScissors } from "react-icons/fi";
+import { FiArrowUpRight, FiCpu, FiLayers, FiMic, FiScissors } from "react-icons/fi";
 import "./Work.css";
 
 const projects = [
@@ -34,30 +34,6 @@ const projects = [
     description: "Compress a prompt locally with LLMLingua-2, preserve code and structured input, and compare token counts before copying the result.",
     link: "https://github.com/RAMBO-LC/RAMBO-LC/tree/main/projects/prompt-trim",
     action: "Read walkthrough",
-  },
-  {
-    name: "Cue Shift",
-    icon: FiClock,
-    stack: "JavaScript / SubRip",
-    description: "Fix captions that arrive too early or too late. Shift a subtitle track by milliseconds, check its cue timing, and download the adjusted SRT.",
-    link: "https://rambo-lc.github.io/browser-studio-tools/cue-shift/",
-    action: "Try Cue Shift",
-  },
-  {
-    name: "Gradient Desk",
-    icon: FiDroplet,
-    stack: "JavaScript / CSS",
-    description: "Mix two colors on a live canvas, rotate the gradient, and copy the exact CSS for your own design.",
-    link: "https://rambo-lc.github.io/browser-studio-tools/gradient-desk/",
-    action: "Try Gradient Desk",
-  },
-  {
-    name: "Proof Forge",
-    icon: FiBookOpen,
-    stack: "TypeScript / Prototype",
-    description: "An early portfolio project exploring how developers could collect projects, contributions and credentials in one place for recruiters to review.",
-    link: "https://github.com/RAMBO-LC/Proof_Forge",
-    action: "Explore prototype source",
   },
 ];
 
