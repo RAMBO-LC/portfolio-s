@@ -3,6 +3,14 @@ import "./Work.css";
 
 const projects = [
   {
+    name: "Lane Lab",
+    icon: FiCpu,
+    stack: "JavaScript / Canvas",
+    description: "Watch a radial-basis network pick open lanes across eight traffic formations, then take the wheel and try the same course yourself.",
+    link: "https://rambo-lc.github.io/neuralnetwork/",
+    action: "Drive the course",
+  },
+  {
     name: "VaaniPay",
     icon: FiMic,
     stack: "React / TypeScript",
